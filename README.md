@@ -1,150 +1,62 @@
 <div align="center">
 
-# Muhammad Awais
+<img src="assets/header.svg" width="100%" alt="Muhammad Awais, AI Engineer" />
 
-### Software Engineer • AI Engineer • Building Modern Apps & Intelligent Systems
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=netlify&logoColor=white)](https://muhammad-awais-portfolio-93.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-awais-870042372/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:awais14940@gmail.com)
+
+**I build AI products end to end: the LLM pipeline, the backend, and the app people actually use.**<br/>
+CS graduate from CUST Islamabad · CGPA 3.93/4.00 · Silver Medalist
+
+</div>
+
+## 🎙️ Voice AI, end to end
+
+<img src="assets/pipeline.svg" width="100%" alt="NOVA pipeline: wake word, speech to text, LLM, intent, action, text to speech" />
+
+## 🚀 Featured work
 
 <p align="center">
-  <a href="https://muhammad-awais-portfolio-93.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  
-  <a href="https://www.linkedin.com/in/muhammad-awais-870042372/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  
-  <a href="mailto:awais14940@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://github.com/awais-124/nova-landing"><img src="assets/nova.svg" width="49%" alt="NOVA: voice assistant for cars" /></a>
+  <a href="https://github.com/awais-124/react-native-chat-app"><img src="assets/cipherchat.svg" width="49%" alt="CipherChat: encrypted Android messaging" /></a>
+  <a href="https://github.com/awais-124/react-student-portal"><img src="assets/student-portal.svg" width="49%" alt="Student Portal: React and Firebase" /></a>
+  <a href="https://github.com/awais-124/fine-tuning-distilbert"><img src="assets/ml-lab.svg" width="49%" alt="ML Lab: DistilBERT fine-tuning" /></a>
 </p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Applications;React+Native+%7C+Flutter+%7C+Web+Development;LLMs+%7C+RAG+%7C+Modern+Full-Stack+Systems;Always+Learning+Something+New" />
+<p align="center"><a href="https://github.com/awais-124/intrusion-detection-using-ml">Network intrusion detection repo →</a></p>
 
-</div>
+## 💼 Experience
 
----
+**Mobile Engineer · Centrox AI** &nbsp;`Aug 2025 – Sep 2026`
 
-## About Me
+- ⚡ Resolved **150+ production issues**
+- 💬 Built real-time chat, push notifications and subscriptions
+- 🗣️ Developed real-time voice and 3D avatar features for an AI app
 
-```yaml
-Name: Muhammad Awais
-Location: Pakistan
-Education: BS Computer Science
-Focus:
-  - AI Engineering
-  - Full-Stack Development
-  - Cross-Platform Mobile Apps
-  - NLP & LLM Applications
-Current Interests:
-  - Retrieval-Augmented Generation (RAG)
-  - AI-powered Systems
-  - Modern App Architectures
-  - Intelligent User Experiences
-```
+## 🧰 Toolbox
 
-I’m a software engineer passionate about building scalable applications and AI-powered systems that solve real-world problems.
+**AI & LLMs**
 
-My work blends **software engineering**, **mobile development**, and **artificial intelligence** — especially around **LLMs**, **NLP**, and modern cross-platform experiences.
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-0F766E?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7C3AED?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFB000?style=for-the-badge&logo=huggingface&logoColor=black)
+![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-DB2777?style=for-the-badge)
+![Fine-tuning](https://img.shields.io/badge/Fine--tuning_(Llama,_Gemma)-4338CA?style=for-the-badge)
 
-I enjoy turning ideas into polished products while continuously exploring emerging technologies and engineering practices.
+**Build & ship**
 
----
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,fastapi,react,nextjs,ts,js,nodejs,laravel,postgres,mysql,firebase,flutter,git,figma&perline=8" alt="Python, TensorFlow, PyTorch, FastAPI, React, Next.js, TypeScript, JavaScript, Node.js, Laravel, PostgreSQL, MySQL, Firebase, Flutter, Git, Figma" />
 
-# Tech Stack
+## 📈 GitHub activity
 
 <div align="center">
 
-## Languages
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=awais-124&theme=tokyonight" width="100%" alt="Contribution overview" />
 
-<img src="https://skillicons.dev/icons?i=js,python,cpp,java,php,dart" />
-
-## Frontend & Mobile
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind" />
-
-## Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,laravel,mysql,firebase" />
-
-## AI / ML
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-
-## Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,androidstudio" />
+<img src="https://streak-stats.demolab.com/?user=awais-124&theme=tokyonight&hide_border=true" width="58%" alt="Contribution streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=awais-124&theme=tokyonight" width="40%" alt="Top languages" />
 
 </div>
-
----
-
-# What I Build
-
-### AI & Intelligent Systems
-- LLM-powered applications
-- RAG pipelines
-- NLP-based solutions
-- AI-assisted workflows
-
-### Mobile Applications
-- React Native apps
-- Flutter cross-platform apps
-- Clean UI/UX focused experiences
-
-### Full-Stack Platforms
-- Modern web applications
-- REST APIs & backend systems
-- Authentication & database integration
-- Scalable architectures
-
----
-
-# Currently Exploring
-
-- Advanced RAG Architectures
-- Fine-tuning Lightweight LLMs
-- Next.js & Modern Backend Systems
-- AI Agents & Workflow Automation
-- React Native New Architecture
-- High-performance Mobile UI Systems
-
----
-
-# GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=awais-124&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" />
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=awais-124&theme=tokyonight&hide_border=true&border_radius=10" />
-
-</div>
-
-<div align="center">
-
-<img width="720" src="https://github-readme-activity-graph.vercel.app/graph?username=awais-124&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
-
-# Featured Technologies
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-111827?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLMs-1D4ED8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Full_Stack-059669?style=for-the-badge" />
-</p>
-
----
-
-# Philosophy
-
-> Build clean.  
-> Learn continuously.  
-> Create technology that actually helps people.
-
----
